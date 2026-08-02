@@ -487,11 +487,15 @@ Final_Bike_Project/
 
 ---
 
-## 👤 Author
+## Team Project
 
-**Suriyan**
-
----
+This project was developed as a collaborative academic project.
+Team Members:
+- Sairam
+- Suriyan
+- Arjun
+- Arun Aditya
+- Roshan
 
 ## 📝 License
 
